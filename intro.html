@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Document Object Model - DOM</h1>
+    <p>
+      The DOM is a browser tool/api/extension/software that converts a html
+      document into a nested javascript object, allowing for manipulation
+    </p>
+    <button>Test</button>
+    <script>
+      const colors = ["pink", "green", "yellow", "blue", "orange", "purple"];
+      document.body.append(
+        "Javascript DOM in action - appending/adding text to the page",
+      );
+      document.querySelector("button").addEventListener("click", () => {
+        const randomIndex = Math.floor(Math.random() * colors.length);
+        document.body.style.backgroundColor = colors[randomIndex];
+      });
+    </script>
+  </body>
+</html>
+
+      //query selector --- identify an element --- getElementbyid, getElementByClassName, querySelectorAll, getElementsByTagName
+      //Assignment -- fully functioning mobile menu button, a fully working dark mode switching button

@@ -1,0 +1,105 @@
+:root {
+  --main-color: #f7f7f7;
+  --black: black;
+  --green: #078930;
+  --blue: #1345a8;
+  --red: #da121a;
+}
+
+body {
+  margin: 0;
+  background-color: var(--main-color);
+}
+
+header,
+.home-container,
+footer {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+/* header */
+.main-header {
+  display: flex;
+  align-items: center; /* Vertically centers logo and bar */
+  padding: 20px 40px;
+  gap: 30px; /* Space between logo and the black bar */
+  background-color: var(--green);
+  z-index: 9999;
+  top: 0;
+}
+
+.logo {
+  color: white;
+  font-family: serif;
+  font-size: 2rem;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.nav-capsule {
+  background-color: var(--black);
+  display: flex;
+  flex-direction: column; /* 1. Stacks links vertically */
+  align-items: flex-start; /* 2. Aligns text to the left */
+  padding: 20px 30px; /* 3. Adds breathing room around the links */
+
+  width: fit-content; /* 4. THE KEY: Shrinks the box to fit the text */
+  height: auto; /* 5. Allows the box to grow as long as the list */
+
+  border-radius: 0; /* As per your request */
+  gap: 15px; /* Space between individual links */
+}
+
+/* This class will be added/removed by JavaScript */
+.nav-capsule.active {
+  display: flex;
+  flex-direction: column; /* Stacks the links vertically for mobile */
+  position: absolute;
+  top: 64px; /* Positions it below the header */
+  left: 0;
+  right: 0;
+  height: auto; /* Lets the capsule grow with the links */
+  padding: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin: 0;
+  padding-right: 5px;
+  padding-left: 5px;
+  font-size: large;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem; /* Increases the actual character size */
+  letter-spacing: 1px; /* Adds space between letters for readability */
+  text-transform: uppercase; /* Ensures they stay sharp and uniform */
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: var(--blue);
+}
+.search-icon {
+  color: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding-left: 10px;
+}
+.search-icon:hover {
+  filter: brightness(1.2);
+}
+
+.logo-container,
+.nav-capsule {
+  display: none;
+}
